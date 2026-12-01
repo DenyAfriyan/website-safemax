@@ -1,9 +1,140 @@
 @import 'tailwindcss';
+@import 'flowbite/src/themes/default';
+
+@plugin 'flowbite/plugin';
+@source '../../node_modules/flowbite';
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
 
 @theme {
+    --color-brand: #075da5;
+    --color-brand-light: #319fc9;
+    --color-ink: #171717;
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+    }
+}
+
+@layer components {
+    @media (prefers-reduced-motion: no-preference) {
+        .language-menu:not([hidden]) {
+            animation: language-menu-enter 160ms ease-out;
+        }
+    }
+    .site-container {
+        width: min(100% - 2rem, 85rem);
+        margin-inline: auto;
+    }
+
+    @media (width < 30rem) {
+        .header-brand strong {
+            font-size: .75rem;
+        }
+    }
+
+    .contact-layout {
+        width: min(calc(100% - 2rem), 74rem);
+    }
+
+    @media (width >= 64rem) {
+        .contact-layout {
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        }
+    }
+
+    .project-gallery {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .5rem;
+    }
+
+    @media (width >= 64rem) {
+        .project-gallery {
+            aspect-ratio: 2.67;
+            grid-template-columns: minmax(0, 1.87fr) minmax(0, 1fr);
+            grid-template-rows: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    .home-card-track {
+        display: grid;
+        grid-auto-flow: column;
+        gap: .75rem;
+        overflow-x: auto;
+        padding-block-end: .75rem;
+        scroll-snap-type: x mandatory;
+        scrollbar-color: var(--color-brand) transparent;
+    }
+
+    .client-marquee-window {
+        container-type: inline-size;
+        overflow: hidden;
+    }
+
+    .client-marquee-track {
+        display: flex;
+        width: max-content;
+        animation: client-marquee-slide 36s linear infinite;
+    }
+
+    .client-marquee-window:nth-child(even) .client-marquee-track {
+        animation-direction: reverse;
+        animation-duration: 42s;
+    }
+
+    .client-marquee:has(input:checked) .client-marquee-track,
+    .client-marquee-window:hover .client-marquee-track {
+        animation-play-state: paused;
+    }
+
+    .client-marquee-list {
+        display: flex;
+        flex: none;
+        min-width: 100cqw;
+        justify-content: space-around;
+        gap: 1rem;
+        padding-inline: .5rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .client-marquee-track {
+            width: 100%;
+            animation: none;
+        }
+
+        .client-marquee-list {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .client-marquee-list[aria-hidden="true"] {
+            display: none;
+        }
+    }
+}
+
+@keyframes language-menu-enter {
+    from {
+        opacity: 0;
+        transform: translateY(-.25rem);
+    }
+}
+
+@keyframes client-marquee-slide {
+    to {
+        transform: translateX(-50%);
+    }
 }
