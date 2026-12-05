@@ -9,6 +9,7 @@ return [
         ['construction', 'catalog.construction.title', 'catalog.construction.summary', 'construction'],
         ['manpower', 'catalog.manpower.title', 'catalog.manpower.summary', 'assembly'],
     ],
+    'featured_projects' => ['terminal-lpg-tuban', 'pltgu-jawa-1', 'gudang-garam', 'smelter-manyar'],
     'projects' => [
         'paiton-unit-7-8' => [
             'title' => 'catalog.paiton-unit-7-8.title',
@@ -50,13 +51,23 @@ return [
             'gallery' => ['projects/smelter-1', 'projects/smelter-2'],
             'body' => 'catalog.smelter-manyar.body',
         ],
+        'terminal-lpg-tuban' => [
+            'title' => 'catalog.terminal-lpg-tuban.title',
+            'description' => 'catalog.terminal-lpg-tuban.description',
+            'category' => 'catalog.terminal-lpg-tuban.category',
+            'location' => 'catalog.terminal-lpg-tuban.location',
+            'date' => 'catalog.terminal-lpg-tuban.date',
+            'image' => 'projects/tuban-offshore',
+            'gallery' => ['projects/tuban-onshore', 'projects/tuban-piping'],
+            'body' => 'catalog.terminal-lpg-tuban.body',
+        ],
     ],
     'experience' => [
+        ['2026', 'catalog.experience_2026.title', 'catalog.experience_2026.description'],
         ['2025', 'catalog.experience_2025.title', 'catalog.experience_2025.description'],
         ['2024', 'catalog.experience_2024.title', 'catalog.experience_2024.description'],
         ['2023', 'catalog.experience_2023.title', 'catalog.experience_2023.description'],
         ['2022', 'catalog.experience_2022.title', 'catalog.experience_2022.description'],
-        ['2020', 'catalog.experience_2020.title', 'catalog.experience_2020.description'],
     ],
     'clients' => [
         ['eliama' => 'Eliama', 'minimax' => 'Minimax', 'nauli' => 'Nauli Mitra Strategic', 'pln-np' => 'PLN Nusantara Power', 'guardfire' => 'Guardfire'],

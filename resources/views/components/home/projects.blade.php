@@ -5,7 +5,8 @@
         <h2 id="projects-title" class="text-4xl font-semibold text-white md:text-6xl">{{ __('site.featured') }}</h2>
         <p class="mt-4 mb-6 max-w-3xl leading-relaxed text-white/90">{{ __('site.featured_intro') }}</p>
         <ul class="home-card-track auto-cols-[min(84%,22rem)] lg:auto-cols-[minmax(0,1fr)]" tabindex="0" aria-label="{{ __('site.featured_list') }}">
-            @foreach (config('safemax.projects') as $slug => $project)
+            @foreach (config('safemax.featured_projects') as $slug)
+                @php($project = config("safemax.projects.$slug"))
                 <li class="snap-start">
                     <a href="{{ route('projects.show', $slug) }}" class="group block focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand">
                         <div @class(['flex min-h-50 flex-col p-6', 'bg-[#207da1] text-white' => in_array($loop->index, [1, 2], true), 'bg-white' => !in_array($loop->index, [1, 2], true)])>

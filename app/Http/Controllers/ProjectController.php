@@ -19,7 +19,7 @@ class ProjectController extends Controller
 
         return view('project', [
             'project' => $projects[$project],
-            'relatedProjects' => array_diff_key($projects, [$project => true]),
+            'relatedProjects' => array_slice(array_diff_key($projects, [$project => true]), 0, 3, true),
         ]);
     }
 }
