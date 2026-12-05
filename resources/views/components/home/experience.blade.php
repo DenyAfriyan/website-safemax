@@ -13,8 +13,7 @@
         </dl>
     </div>
     <div>
-        <p id="experience-scroll-hint" class="mb-4 text-sm text-neutral-600">{{ __('site.scroll_projects') }}</p>
-        <div role="region" aria-label="{{ __('site.timeline') }}" aria-describedby="experience-scroll-hint" tabindex="0"
+        <div role="region" aria-label="{{ __('site.timeline') }}" tabindex="0"
             class="max-h-96 overflow-y-auto pl-8 pr-4 [scrollbar-color:var(--color-brand)_transparent] [scrollbar-width:thin] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
             <x-site.project-timeline :projects="config('safemax.experience')" />
         </div>

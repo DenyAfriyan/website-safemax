@@ -95,7 +95,7 @@
         animation-duration: 42s;
     }
 
-    .client-marquee:has(input:checked) .client-marquee-track,
+    .client-marquee:focus-within .client-marquee-track,
     .client-marquee-window:hover .client-marquee-track {
         animation-play-state: paused;
     }

@@ -1,11 +1,7 @@
 <section aria-labelledby="clients-title" class="site-container py-10 text-center">
     <x-site.section-label class="mb-10 justify-center text-brand">{{ __('site.clients') }}</x-site.section-label>
     <h2 id="clients-title" class="mb-12 text-4xl md:mb-20 md:text-6xl">{{ __('site.clients_title') }}</h2>
-    <div class="client-marquee">
-        <label class="mb-6 inline-flex min-h-11 cursor-pointer items-center gap-2 text-sm text-neutral-600 motion-reduce:hidden">
-            <input type="checkbox" class="size-4 accent-brand">
-            {{ __('site.pause_logos') }}
-        </label>
+    <div class="client-marquee" role="group" aria-labelledby="clients-title" tabindex="0">
         <div class="space-y-6 md:space-y-8">
         @foreach (config('safemax.clients') as $row)
             <div class="client-marquee-window">
