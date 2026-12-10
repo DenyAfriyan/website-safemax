@@ -5,9 +5,17 @@
         @foreach (config('safemax.services') as [$id, $title, $description, $image])
             <article data-service-slide="{{ $id }}" @if (! $loop->first) hidden @endif>
                 <div class="relative isolate flex min-h-[36rem] items-end pb-44 sm:min-h-[35rem] sm:pb-32 lg:min-h-[min(62vw,46rem)] lg:items-center lg:pb-24">
-                    <img src="{{ asset("images/safemax/{$image}.webp") }}" alt=""
+                    @if ($loop->first || $id === 'procurement')
+                        <video muted playsinline preload="{{ $loop->first ? 'metadata' : 'none' }}" aria-hidden="true"
+                            poster="{{ asset("images/safemax/{$image}.jpg") }}"
+                            class="absolute inset-0 -z-20 size-full object-cover">
+                            <source src="{{ asset($id === 'procurement' ? 'videos/material-equipment.mp4' : 'videos/home-hero.mp4') }}" type="video/mp4">
+                        </video>
+                    @else
+                    <img src="{{ asset("images/safemax/{$image}.jpg") }}" alt=""
                         @if ($loop->first) fetchpriority="high" @else loading="lazy" @endif
                         class="absolute inset-0 -z-20 size-full object-cover">
+                    @endif
                     <div aria-hidden="true" class="absolute inset-0 -z-10 bg-linear-to-t from-black/95 via-black/55 to-black/20 lg:bg-linear-to-r lg:from-black/90 lg:via-black/60 lg:to-black/15"></div>
                     <div aria-hidden="true" class="absolute inset-x-0 bottom-0 -z-10 h-48 bg-linear-to-t from-slate-950/90 to-transparent"></div>
                     <div class="site-container py-12 sm:py-16 lg:px-[9%]">

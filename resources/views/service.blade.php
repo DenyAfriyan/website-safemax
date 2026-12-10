@@ -7,7 +7,7 @@
 @endphp
 
 <x-layouts.site :title="$title.' | PT Safemax Indonesia'" :description="$description">
-    <img src="{{ asset('images/safemax/'.$image.'.webp') }}" alt="" fetchpriority="high"
+    <img src="{{ asset('images/safemax/'.$image.'.jpg') }}" alt="" fetchpriority="high"
         class="aspect-[1.65] max-h-[36rem] w-full object-cover sm:aspect-[2.6]">
 
     <div class="mx-auto grid max-w-[90rem] gap-8 px-4 pt-4 pb-14 lg:grid-cols-[minmax(12rem,18%)_minmax(0,1fr)] lg:gap-10 lg:pr-12 lg:pb-16">
@@ -35,13 +35,13 @@
                     </ul>
                 </div>
                 <div class="relative isolate pt-4 pl-4 before:absolute before:top-0 before:left-0 before:-z-10 before:h-2/5 before:w-2/5 before:bg-brand">
-                    <img src="{{ asset('images/safemax/'.$image.'.webp') }}" alt="" loading="lazy" class="aspect-[1.3] w-full object-cover">
+                    <img src="{{ asset('images/safemax/'.$image.'.jpg') }}" alt="" loading="lazy" class="aspect-[1.3] w-full object-cover">
                 </div>
             </section>
 
             <div class="mt-10 grid grid-cols-3 gap-3 lg:mt-12 lg:max-w-[58rem]">
                 @foreach ($detail['gallery'] as $photo)
-                    <img src="{{ asset('images/safemax/'.$photo.'.webp') }}" alt="" loading="lazy" class="aspect-square w-full object-cover md:aspect-[1.25]">
+                    <img src="{{ asset('images/safemax/'.$photo.'.jpg') }}" alt="" loading="lazy" class="aspect-square w-full object-cover md:aspect-[1.25]">
                 @endforeach
             </div>
             <p class="mt-7 leading-relaxed">{{ __($detail['example']) }}</p>

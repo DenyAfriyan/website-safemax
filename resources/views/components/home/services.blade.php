@@ -9,7 +9,7 @@
         <ul class="home-card-track auto-cols-[min(85%,26rem)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" tabindex="0" aria-label="{{ __('site.service_list') }}">
             @foreach (config('safemax.services') as [$id, $title, $description, $image])
                 <li id="{{ $id }}" class="flex min-h-120 snap-start flex-col bg-neutral-100 p-5 text-ink transition-colors duration-300 ease-out hover:bg-ink hover:text-white focus-within:bg-ink focus-within:text-white target:ring-4 target:ring-inset target:ring-brand motion-reduce:transition-none">
-                    <img src="{{ asset("images/safemax/{$image}.webp") }}" alt="" loading="lazy" class="aspect-[1.8] w-full object-cover">
+                    <img src="{{ asset("images/safemax/{$image}.jpg") }}" alt="" loading="lazy" class="aspect-[1.8] w-full object-cover">
                     <h3 class="mt-6 text-lg font-bold">{{ __($title) }}</h3>
                     <p class="mt-4 mb-6 text-sm leading-relaxed">{{ __($description) }}</p>
                     <x-site.arrow-link :href="route('services.show', $id)" :label="__('site.view_details', ['title' => __($title)])" class="mt-auto self-start bg-white text-brand hover:bg-blue-100" />

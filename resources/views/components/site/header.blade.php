@@ -36,6 +36,5 @@
                 @endforeach
             </ul>
         </div>
-        <x-site.language-menu />
     </nav>
 </header>

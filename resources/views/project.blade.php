@@ -44,7 +44,7 @@
                 @foreach ($relatedProjects as $slug => $related)
                     <li>
                         <a href="{{ route('projects.show', $slug) }}" class="group block">
-                            <img src="{{ asset('images/safemax/'.$related['image'].'.webp') }}" alt="" loading="lazy" class="aspect-[1.35] w-full object-cover">
+                            <img src="{{ asset('images/safemax/'.$related['image'].'.jpg') }}" alt="" loading="lazy" class="aspect-[1.35] w-full object-cover">
                             <h3 class="mt-3 font-bold group-hover:text-brand group-hover:underline">{{ __($related['title']) }}</h3>
                             <p class="mt-2 text-sm text-neutral-600">{{ __($related['description']) }}</p>
                         </a>

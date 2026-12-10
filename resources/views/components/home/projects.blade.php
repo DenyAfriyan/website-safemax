@@ -14,7 +14,7 @@
                             <p class="mt-2 mb-4 text-sm leading-relaxed">{{ __($project['description']) }}</p>
                             <span aria-hidden="true" class="mt-auto self-start bg-white px-4 py-1 text-2xl text-brand">→</span>
                         </div>
-                        <img src="{{ asset('images/safemax/'.$project['image'].'.webp') }}" alt="" loading="lazy" class="aspect-[1.9] w-full object-cover">
+                        <img src="{{ asset('images/safemax/'.$project['image'].'.jpg') }}" alt="" loading="lazy" class="aspect-[1.9] w-full object-cover">
                     </a>
                 </li>
             @endforeach
