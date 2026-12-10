@@ -1,5 +1,5 @@
 @php
-    $mapQuery = rawurlencode('Graha Komando, Jl. Raya Cipinang Indah No. 1, Jatinegara, Jakarta Timur 13420');
+    $mapQuery = rawurlencode('Green Sedayu Biz Park Cakung Blok GS 8A No.50, RT.7/RW.6, Cakung Tim., Kec. Cakung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13910');
 @endphp
 
 <x-layouts.site :title="__('site.contact').' | PT Safemax Indonesia'"

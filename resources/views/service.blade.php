@@ -7,7 +7,7 @@
 @endphp
 
 <x-layouts.site :title="$title.' | PT Safemax Indonesia'" :description="$description">
-    <img src="{{ asset('images/safemax/'.$image.'.jpg') }}" alt="" fetchpriority="high"
+    <img src="{{ asset('images/safemax/'.$image.'.jpg') }}" alt="{{ $title }} — PT Safemax Indonesia" fetchpriority="high"
         class="aspect-[1.65] max-h-[36rem] w-full object-cover sm:aspect-[2.6]">
 
     <div class="mx-auto grid max-w-[90rem] gap-8 px-4 pt-4 pb-14 lg:grid-cols-[minmax(12rem,18%)_minmax(0,1fr)] lg:gap-10 lg:pr-12 lg:pb-16">

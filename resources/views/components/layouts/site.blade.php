@@ -1,5 +1,5 @@
 @props([
-    'title' => 'PT Safemax Indonesia',
+    'title' => 'PT Safemax Indonesia | Fire Protection & Engineering',
     'description' => __('site.site_meta'),
 ])
 
@@ -10,6 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ $description }}">
     <title>{{ $title }}</title>
+    <x-site.seo :title="$title" :description="$description" />
     <link rel="icon" type="image/webp" href="{{ asset('images/safemax/emblem.webp') }}">
     @fonts
     @vite(['resources/css/app.css', 'resources/js/app.js'])

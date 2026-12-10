@@ -98,7 +98,7 @@ return [
     'office' => 'Office Location',
     'office_floor' => 'Graha Komando, 3rd Floor',
     'office_city' => 'Jatinegara, East Jakarta 13420',
-    'map_title' => 'Map of the Safemax office at Graha Komando',
+    'map_title' => 'Safemax location at Green Sedayu Biz Park Cakung',
     'open_map' => 'Open in Google Maps',
     'open_map_new' => 'Open in Google Maps (new tab)',
     'footer_intro' => 'Engineering, procurement, and construction for mechanical, electrical, instrumentation, piping, and fire protection systems.',

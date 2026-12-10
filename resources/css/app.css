@@ -87,12 +87,12 @@
     .client-marquee-track {
         display: flex;
         width: max-content;
-        animation: client-marquee-slide 36s linear infinite;
+        animation: client-marquee-slide 120s linear infinite;
     }
 
     .client-marquee-window:nth-child(even) .client-marquee-track {
         animation-direction: reverse;
-        animation-duration: 42s;
+        animation-duration: 140s;
     }
 
     .client-marquee:focus-within .client-marquee-track,
