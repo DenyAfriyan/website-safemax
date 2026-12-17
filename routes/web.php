@@ -11,10 +11,9 @@ Route::get('/robots.txt', function () {
     return response("User-agent: *\nAllow: /\n\nSitemap: ".rtrim(config('app.url'), '/')."/sitemap.xml\n",
         200, ['Content-Type' => 'text/plain; charset=UTF-8']);
 });
-Route::permanentRedirect('/about-us', '/tentang-kami');
-Route::permanentRedirect('/contact-us', '/kontak');
-Route::view('/tentang-kami', 'about')->name('about');
-Route::view('/kontak', 'contact')->name('contact');
-Route::redirect('/layanan', '/layanan/design-engineering')->name('services.index');
-Route::get('/layanan/{service}', ServiceController::class)->name('services.show');
-Route::get('/proyek/{project?}', ProjectController::class)->name('projects.show');
+
+Route::view('/about', 'about')->name('about');
+Route::view('/contact', 'contact')->name('contact');
+Route::redirect('/services', '/services/design-engineering')->name('services.index');
+Route::get('/services/{service}', ServiceController::class)->name('services.show');
+Route::get('/projects/{project?}', ProjectController::class)->name('projects.show');
