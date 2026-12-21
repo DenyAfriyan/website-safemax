@@ -54,5 +54,5 @@
         </section>
     </div>
 
-    <x-site.project-contact />
+    <x-site.project-contact class="mb-12 lg:mb-20" />
 </x-layouts.site>

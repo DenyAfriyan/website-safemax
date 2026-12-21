@@ -1,10 +1,10 @@
 @php
     $gallery = [
-        'assembly' => __('site.footer_team'),
-        'building' => __('site.footer_building'),
-        'technician' => __('site.footer_technician'),
-        'inspection' => __('site.footer_inspection'),
-        'testing' => __('site.footer_testing'),
+        'assembly.webp' => __('site.footer_team'),
+        config('safemax.home_images.footer') => __('site.footer_lift'),
+        'technician.webp' => __('site.footer_technician'),
+        'inspection.webp' => __('site.footer_inspection'),
+        'testing.webp' => __('site.footer_testing'),
     ];
 @endphp
 
@@ -12,7 +12,7 @@
     <div class="site-container">
         <div class="grid grid-cols-2 gap-2 sm:grid-cols-[3fr_1fr_1fr] sm:grid-rows-2">
             @foreach ($gallery as $image => $alt)
-                <img src="{{ asset("images/safemax/{$image}.webp") }}" alt="{{ $alt }}" loading="lazy"
+                <img src="{{ asset("images/safemax/{$image}") }}" alt="{{ $alt }}" loading="lazy"
                     @class(['size-full object-cover brightness-75', 'col-span-2 aspect-[2.55] sm:col-span-1 sm:row-span-2' => $loop->first, 'aspect-[1.8] min-h-0' => !$loop->first])>
             @endforeach
         </div>
@@ -30,9 +30,7 @@
             </div>
             <address class="text-sm leading-relaxed not-italic text-neutral-300">
                 <h2 class="mb-3 text-base font-semibold text-white">{{ __('site.footer_address') }}</h2>
-                {{ __('site.office_floor') }}<br>
-                Jl. Raya Cipinang Indah No. 1<br>
-                {{ __('site.office_city') }}
+                <x-site.office-address />
             </address>
             <nav aria-label="{{ __('site.footer_nav') }}" class="text-sm">
                 <h2 class="mb-3 text-base font-semibold">{{ __('site.footer_links') }}</h2>

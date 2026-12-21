@@ -4,7 +4,7 @@
         <div>
             <h2 id="about-title" class="mb-9 text-4xl leading-tight font-bold md:text-6xl">PT SAFEMAX INDONESIA</h2>
             <div class="relative isolate max-w-2xl pr-[15%] pb-[8%] pt-[6%] before:absolute before:inset-[0_6%_16%_18%] before:-z-10 before:bg-brand">
-                <img src="{{ asset('images/safemax/building-figma.png') }}" alt="{{ __('site.building') }}" width="2132" height="1916" loading="lazy" decoding="async"
+                <img src="{{ asset('images/safemax/'.config('safemax.home_images.about')) }}" alt="{{ __('site.terminal_photo') }}" width="1440" height="1080" loading="lazy" decoding="async"
                     class="aspect-[1.1] w-full object-cover">
                 <img src="{{ asset('images/safemax/assembly.webp') }}" alt="{{ __('site.assembly') }}" loading="lazy"
                     class="absolute right-0 bottom-0 aspect-[1.13] w-2/5 border-4 border-white object-cover">

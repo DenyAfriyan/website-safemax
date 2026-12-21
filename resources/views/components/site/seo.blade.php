@@ -1,5 +1,6 @@
 @props(['title', 'description'])
 @php
+    $office = config('safemax.office');
     $base = rtrim(config('app.url'), '/');
     $canonical = $base.request()->getPathInfo();
     $logo = $base.'/images/safemax/emblem.webp';
@@ -20,9 +21,10 @@
                 'telephone' => '+62-21-2246-7888',
                 'address' => [
                     '@type' => 'PostalAddress',
-                    'streetAddress' => 'Graha Komando, Jl. Raya Cipinang Indah No. 1',
-                    'addressLocality' => 'Jakarta Timur',
-                    'postalCode' => '13420',
+                    'streetAddress' => $office['street'],
+                    'addressLocality' => $office['city'],
+                    'addressRegion' => $office['region'],
+                    'postalCode' => $office['postal_code'],
                     'addressCountry' => 'ID',
                 ],
             ],

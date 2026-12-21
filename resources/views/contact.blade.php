@@ -1,7 +1,3 @@
-@php
-    $mapQuery = rawurlencode('Green Sedayu Biz Park Cakung Blok GS 8A No.50, RT.7/RW.6, Cakung Tim., Kec. Cakung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13910');
-@endphp
-
 <x-layouts.site :title="__('site.contact').' | PT Safemax Indonesia'"
     :description="__('site.contact_meta')">
     <section aria-labelledby="contact-title" class="bg-neutral-100">
@@ -33,9 +29,7 @@
                         </svg>
                         <h2 class="mb-2 text-xl font-semibold">{{ __('site.office') }}</h2>
                         <address class="leading-relaxed not-italic text-neutral-700">
-                            {{ __('site.office_floor') }}<br>
-                            Jl. Raya Cipinang Indah No. 1<br>
-                            {{ __('site.office_city') }}
+                            <x-site.office-address />
                         </address>
                     </div>
                 </div>
@@ -44,12 +38,12 @@
             <div class="overflow-hidden border border-neutral-300 bg-white">
                 <iframe
                     title="{{ __('site.map_title') }}"
-                    src="https://maps.google.com/maps?q={{ $mapQuery }}&amp;z=16&amp;output=embed"
+                    src="{{ config('safemax.office.maps_embed_url') }}"
                     width="560" height="400" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
                     class="block h-80 w-full lg:h-100"
                     allowfullscreen></iframe>
                 <div class="border-t border-neutral-200 px-4 py-2">
-                    <x-site.arrow-link :href="'https://www.google.com/maps/search/?api=1&query='.$mapQuery"
+                    <x-site.arrow-link :href="config('safemax.office.maps_url')"
                         target="_blank" rel="noopener noreferrer" :label="__('site.open_map_new')"
                         class="!px-0 text-brand hover:underline">
                         {{ __('site.open_map') }}

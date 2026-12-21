@@ -1,13 +1,35 @@
 <?php
 
+$office = [
+    'street' => 'Green Sedayu Biz Park Cakung Blok GS 8A No.50, RT.7/RW.6, Cakung Tim., Kec. Cakung',
+    'city' => 'Kota Jakarta Timur',
+    'region' => 'Daerah Khusus Ibukota Jakarta',
+    'postal_code' => '13910',
+    'maps_url' => 'https://maps.app.goo.gl/4nCoDjwbYmmApqyy5',
+    'maps_embed_url' => 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d495.6576390423817!2d106.94709526012942!3d-6.168215747632342!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698bf002676375%3A0x58918daecfe26422!2sPT%20SAFEMAX%20INDONESIA!5e0!3m2!1sid!2sid!4v1797878139109!5m2!1sid!2sid',
+];
+
 return [
+    'office' => $office,
+    'office_address' => "{$office['street']}, {$office['city']}, {$office['region']} {$office['postal_code']}",
+    'project_contact_image' => 'services/project-meeting.jpg',
+    'home_images' => [
+        'about' => 'services/terminal-jetty.jpg',
+        'footer' => 'services/steel-erection.jpg',
+        'team' => 'services/safemax-team.jpg',
+    ],
+    'service_videos' => [
+        'design-engineering' => 'videos/mechanical-design.mp4',
+        'procurement' => 'videos/material-equipment.mp4',
+        'electrical' => 'videos/electrical-engineering.mp4',
+    ],
     'services' => [
-        ['design-engineering', 'catalog.design-engineering.title', 'catalog.design-engineering.summary', 'services/mechanical'],
-        ['procurement', 'catalog.procurement.title', 'catalog.procurement.summary', 'services/equipment'],
+        ['design-engineering', 'catalog.design-engineering.title', 'catalog.design-engineering.summary', 'services/pipe-rack'],
+        ['procurement', 'catalog.procurement.title', 'catalog.procurement.summary', 'services/material-yard'],
         ['electrical', 'catalog.electrical.title', 'catalog.electrical.summary', 'services/electrical'],
         ['commissioning', 'catalog.commissioning.title', 'catalog.commissioning.summary', 'services/commissioning'],
-        ['construction', 'catalog.construction.title', 'catalog.construction.summary', 'services/construction'],
-        ['manpower', 'catalog.manpower.title', 'catalog.manpower.summary', 'services/personnel'],
+        ['construction', 'catalog.construction.title', 'catalog.construction.summary', 'services/pipe-lift'],
+        ['manpower', 'catalog.manpower.title', 'catalog.manpower.summary', 'services/field-crew'],
     ],
     'featured_projects' => ['terminal-lpg-tuban', 'pltgu-jawa-1', 'gudang-garam', 'smelter-manyar'],
     'projects' => [

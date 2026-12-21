@@ -7,7 +7,7 @@
         </h1>
     </div>
 
-    <x-about.banner image="about-power-plant.png" :alt="__('site.power_photo')" :width="5604" :height="1768" eager />
+    <x-about.banner :image="config('safemax.home_images.team')" :alt="__('site.team_photo')" :width="1280" :height="536" eager />
     <x-about.profile />
     <x-about.banner image="about-industrial-site.png" :alt="__('site.industrial_photo')" :width="5591" :height="1608" offset-right />
     <x-about.story />
