@@ -1,17 +1,30 @@
 <?php
 
 $office = [
-    'street' => 'Green Sedayu Biz Park Cakung Blok GS 8A No.50, RT.7/RW.6, Cakung Tim., Kec. Cakung',
+    'phones' => [
+        '+622122467888' => '(021) 2246-7888',
+        '+622122469888' => '(021) 2246-9888',
+    ],
+    'email' => 'info@safemax.co.id',
+    'street' => 'Graha Komando Jl Raya Cipinang Indah, Jl. Raya Kalimalang No.1, RT.13/RW.7, Pd. Klp., Kec. Duren Sawit',
     'city' => 'Kota Jakarta Timur',
     'region' => 'Daerah Khusus Ibukota Jakarta',
-    'postal_code' => '13910',
-    'maps_url' => 'https://maps.app.goo.gl/4nCoDjwbYmmApqyy5',
-    'maps_embed_url' => 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d495.6576390423817!2d106.94709526012942!3d-6.168215747632342!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698bf002676375%3A0x58918daecfe26422!2sPT%20SAFEMAX%20INDONESIA!5e0!3m2!1sid!2sid!4v1797878139109!5m2!1sid!2sid',
+    'postal_code' => '13420',
+    'maps_url' => 'https://maps.app.goo.gl/Bvu9BQRSyaKZUkyH8',
+    'maps_embed_url' => 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d495.6576390423817!2d106.9225515!3d-6.24741!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698db1d8879461%3A0x9abb382ccc9efb01!2sPT%20Safemax%20Indonesia!5e0!3m2!1sid!2sid',
 ];
+
+$warehousePin = rawurlencode('-6.168215747632342,106.94709526012942');
+$address = "{$office['street']}, {$office['city']}, {$office['region']} {$office['postal_code']}";
 
 return [
     'office' => $office,
-    'office_address' => "{$office['street']}, {$office['city']}, {$office['region']} {$office['postal_code']}",
+    'office_address' => $address,
+    'warehouse_address' => 'Green Sedayu Biz Park Cakung Blok GS 8A No.50, RT.7/RW.6, Cakung Tim., Kec. Cakung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13910',
+    'warehouse' => [
+        'maps_url' => 'https://www.google.com/maps/search/?api=1&query='.$warehousePin,
+        'maps_embed_url' => 'https://www.google.com/maps?q='.$warehousePin.'&z=18&output=embed',
+    ],
     'project_contact_image' => 'services/project-meeting.jpg',
     'home_images' => [
         'about' => 'services/terminal-jetty.jpg',
@@ -26,7 +39,7 @@ return [
     'services' => [
         ['design-engineering', 'catalog.design-engineering.title', 'catalog.design-engineering.summary', 'services/pipe-rack'],
         ['procurement', 'catalog.procurement.title', 'catalog.procurement.summary', 'services/material-yard'],
-        ['electrical', 'catalog.electrical.title', 'catalog.electrical.summary', 'services/electrical'],
+        ['electrical', 'catalog.electrical.title', 'catalog.electrical.summary', 'services/electrical-site'],
         ['commissioning', 'catalog.commissioning.title', 'catalog.commissioning.summary', 'services/commissioning'],
         ['construction', 'catalog.construction.title', 'catalog.construction.summary', 'services/pipe-lift'],
         ['manpower', 'catalog.manpower.title', 'catalog.manpower.summary', 'services/field-crew'],
@@ -39,8 +52,8 @@ return [
             'category' => 'catalog.paiton-unit-7-8.category',
             'location' => 'catalog.paiton-unit-7-8.location',
             'date' => 'catalog.paiton-unit-7-8.date',
-            'image' => 'projects/paiton-3',
-            'gallery' => ['projects/paiton-2', 'projects/paiton-1'],
+            'image' => 'projects/paiton-plant',
+            'gallery' => ['projects/paiton-spray-test', 'projects/paiton-crew'],
             'body' => 'catalog.paiton-unit-7-8.body',
         ],
         'pltgu-jawa-1' => [
@@ -49,8 +62,9 @@ return [
             'category' => 'catalog.pltgu-jawa-1.category',
             'location' => 'catalog.pltgu-jawa-1.location',
             'date' => 'catalog.pltgu-jawa-1.date',
-            'image' => 'projects/jawa-main',
-            'gallery' => ['projects/jawa-1', 'projects/jawa-2'],
+            'featured_image' => 'projects/jawa-main',
+            'image' => 'projects/jawa-construction',
+            'gallery' => ['projects/jawa-spray-test', 'projects/jawa-2'],
             'body' => 'catalog.pltgu-jawa-1.body',
         ],
         'gudang-garam' => [
@@ -59,8 +73,9 @@ return [
             'category' => 'catalog.gudang-garam.category',
             'location' => 'catalog.gudang-garam.location',
             'date' => 'catalog.gudang-garam.date',
-            'image' => 'projects/gudang-main',
-            'gallery' => ['projects/gudang-1', 'projects/gudang-2'],
+            'featured_image' => 'projects/gudang-lifting',
+            'image' => 'projects/gudang-installation',
+            'gallery' => ['projects/gudang-tank', 'projects/gudang-pipeline'],
             'body' => 'catalog.gudang-garam.body',
         ],
         'smelter-manyar' => [
@@ -69,8 +84,9 @@ return [
             'category' => 'catalog.smelter-manyar.category',
             'location' => 'catalog.smelter-manyar.location',
             'date' => 'catalog.smelter-manyar.date',
-            'image' => 'projects/smelter-main',
-            'gallery' => ['projects/smelter-1', 'projects/smelter-2'],
+            'featured_image' => 'projects/smelter-main',
+            'image' => 'projects/smelter-briefing',
+            'gallery' => ['projects/smelter-team', 'projects/smelter-cables'],
             'body' => 'catalog.smelter-manyar.body',
         ],
         'terminal-lpg-tuban' => [

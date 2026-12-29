@@ -1,5 +1,5 @@
 @props([
-    'title' => 'PT Safemax Indonesia | Fire Protection & Engineering',
+    'title' => __('site.home_title'),
     'description' => __('site.site_meta'),
 ])
 
