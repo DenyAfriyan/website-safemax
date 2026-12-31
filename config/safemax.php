@@ -84,7 +84,6 @@ return [
             'category' => 'catalog.smelter-manyar.category',
             'location' => 'catalog.smelter-manyar.location',
             'date' => 'catalog.smelter-manyar.date',
-            'featured_image' => 'projects/smelter-main',
             'image' => 'projects/smelter-briefing',
             'gallery' => ['projects/smelter-team', 'projects/smelter-cables'],
             'body' => 'catalog.smelter-manyar.body',
